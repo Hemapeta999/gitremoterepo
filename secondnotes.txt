@@ -1,1 +1,2 @@
 this is my 2nd notes after cloning created this text file, downloading it from GitHub to local repo(working directory) on particular location.
+repo1 new branch created
